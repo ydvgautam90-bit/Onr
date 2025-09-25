@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>HealthPlus Medical Store</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <header class="glass">
+    <div class="container">
+      <h1>HealthPlus Medical Store</h1>
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section id="home" class="hero glass">
+    <div class="container">
+      <h2>Your Trusted Pharmacy Partner</h2>
+      <p>Genuine medicines, health products & more delivered to your door.</p>
+    </div>
+  </section>
+
+  <section id="products" class="products">
+    <div class="container">
+      <h2>Our Products</h2>
+
+      <div class="search-filter">
+        <input type="text" id="searchInput" placeholder="Search products...">
+        <select id="categoryFilter">
+          <option value="all">All Categories</option>
+          <option value="tablet">Tablets</option>
+          <option value="syrup">Syrups</option>
+          <option value="vitamin">Vitamins</option>
+        </select>
+      </div>
+
+      <div class="product-list" id="productList">
+        <div class="product-card glass" data-category="tablet">
+          <img src="https://via.placeholder.com/150" alt="Paracetamol">
+          <h3>Paracetamol</h3>
+          <p>500mg Tablets - ₹30</p>
+        </div>
+        <div class="product-card glass" data-category="vitamin">
+          <img src="https://via.placeholder.com/150" alt="Vitamin C">
+          <h3>Vitamin C</h3>
+          <p>Immunity Booster - ₹150</p>
+        </div>
+        <div class="product-card glass" data-category="syrup">
+          <img src="https://via.placeholder.com/150" alt="Cough Syrup">
+          <h3>Cough Syrup</h3>
+          <p>100ml - ₹75</p>
+        </div>
+        <!-- Add more product cards with data-category -->
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact glass">
+    <div class="container">
+      <h2>Contact Us</h2>
+      <form id="contact-form">
+        <input type="text" name="name" placeholder="Your Name" required/>
+        <input type="email" name="email" placeholder="Your Email" required/>
+        <textarea name="message" rows="5" placeholder="Your Message"></textarea>
+        <button type="submit">Send</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="glass">
+    <div class="container">
+      <p>&copy; 2025 HealthPlus Medical Store. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
